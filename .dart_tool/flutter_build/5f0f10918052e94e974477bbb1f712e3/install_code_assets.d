@@ -1,0 +1,1 @@
+ C:\\Users\\Maher\\AndroidStudioProjects\\AgricHub\\.dart_tool\\flutter_build\\5f0f10918052e94e974477bbb1f712e3\\native_assets.json: 
